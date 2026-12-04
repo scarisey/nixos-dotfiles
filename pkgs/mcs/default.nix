@@ -27,5 +27,5 @@ in
     name = "mcs";
     targetPkgs = pkgs: [mcs-dev];
     runScript = "mcs";
-    platforms = lib.platforms."x86_64-linux";
+    platforms = lib.platforms.linux;
   }
