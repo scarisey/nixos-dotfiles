@@ -602,16 +602,16 @@
         "nixpkgs": "nixpkgs_6"
       },
       "locked": {
-        "lastModified": 1796054176,
-        "narHash": "sha256-x/SIRUpSU0EhjeubHPUexVVUCHiPXn2sgLF+W106x8M=",
-        "rev": "8427ce843886296bcba163ed3c6ed4368a676362",
-        "revCount": 6847,
+        "lastModified": 1796067365,
+        "narHash": "sha256-GMsuhRbsixRg99kZt8tELXirgzTHQw5YYjYPiJDjjvE=",
+        "rev": "475da2fb56cd614867ca5609822d0423463df245",
+        "revCount": 7654,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/nix-community/home-manager/0.2605.6847%2Brev-8427ce843886296bcba163ed3c6ed4368a676362/01a22d2c-b1ba-79a2-821b-5b12a944343f/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/nix-community/home-manager/0.2611.7654%2Brev-475da2fb56cd614867ca5609822d0423463df245/01a22df6-7e13-7e71-95c5-9630ce9ce403/source.tar.gz"
       },
       "original": {
         "type": "tarball",
-        "url": "https://flakehub.com/f/nix-community/home-manager/0.2605.%2A"
+        "url": "https://flakehub.com/f/nix-community/home-manager/0.2611.%2A"
       }
     },
     "homelab-nix": {
@@ -619,15 +619,16 @@
         "nixpkgs": "nixpkgs_7"
       },
       "locked": {
-        "lastModified": 1796336867,
-        "narHash": "sha256-HLBKBKOFUffH8aZQU9Z5gmRqKb6yIz9yOMovXkBtI5s=",
+        "lastModified": 1796411539,
+        "narHash": "sha256-j5KzSiJwZ0meDxjc8F3tWjzUPjGX0Z5Z3kgvSU1K4Nw=",
         "owner": "scarisey",
         "repo": "homelab-nix",
-        "rev": "7e292205d0de31a328f31c20f0b8d3e0a21a8630",
+        "rev": "1a940cce6bebaccd2c3b316a6a6b22230fb303ad",
         "type": "github"
       },
       "original": {
         "owner": "scarisey",
+        "ref": "feat/26_11",
         "repo": "homelab-nix",
         "type": "github"
       }
@@ -989,18 +990,15 @@
     },
     "nixpkgs_6": {
       "locked": {
-        "lastModified": 1794872590,
-        "narHash": "sha256-E+XLAfnC7+bdr4qlEgRv6cdGmiqTU5oeFNKCha7epqQ=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "f68407657ad294471eb4b2e65d193df26edf729f",
-        "type": "github"
+        "lastModified": 1796009367,
+        "narHash": "sha256-KSf0+2W9FUhvjOq/LvCBqN4oWfF0Lf0uhUtDLR/xHWc=",
+        "rev": "8ffbc60b79e394393670d18a3c9a6b3d72aac6eb",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixpkgs/26.11/nixpkgs-26.11pre1130136.8ffbc60b79e3/nixexprs.tar.zst"
       },
       "original": {
-        "owner": "NixOS",
-        "ref": "nixos-26.05",
-        "repo": "nixpkgs",
-        "type": "github"
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixpkgs-26.11/nixexprs.tar.zst"
       }
     },
     "nixpkgs_7": {
