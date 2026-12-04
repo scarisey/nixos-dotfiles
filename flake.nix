@@ -26,7 +26,7 @@
     mistral-vibe.url = "github:mistralai/mistral-vibe";
 
     #Homelabe separate module
-    homelab-nix.url = "github:scarisey/homelab-nix/feat/26_11";
+    homelab-nix.url = "github:scarisey/homelab-nix";
 
     #MicroVMs
     microvm = {

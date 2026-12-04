@@ -628,7 +628,6 @@
       },
       "original": {
         "owner": "scarisey",
-        "ref": "feat/26_11",
         "repo": "homelab-nix",
         "type": "github"
       }
