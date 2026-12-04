@@ -35,8 +35,8 @@
     defaultLocale = "fr_FR.UTF-8";
   };
   console.keyMap = "fr";
-  services.journald = {
-    extraConfig = ''
+  services.journald.settings = {
+    Journal = ''
       SystemMaxUse=512MB
       RuntimeMaxUse=512MB
     '';
