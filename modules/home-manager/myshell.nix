@@ -55,7 +55,6 @@ in {
         ttygif
         gifsicle
         rclone
-        cryfs
         cht-sh
         cz-cli
         sshfs
