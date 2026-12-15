@@ -19,5 +19,6 @@
     tuios
     darktable
     filter-nef-by-rating
+    proton-vpn
   ];
 }
