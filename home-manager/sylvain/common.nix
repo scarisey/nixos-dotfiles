@@ -13,8 +13,7 @@
             inputs.android-nixpkgs.hmModule
             inputs.pullix.homeManagerModules.default
             inputs.determinate.homeManagerModules.default
-        ]
-    ++ builtins.attrValues inputs.harness-jail.homeManagerModules;
+        ];
 
   nixpkgs.config = {
     allowUnfree = true;

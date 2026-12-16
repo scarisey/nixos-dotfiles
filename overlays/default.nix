@@ -15,7 +15,7 @@
       llama-cpp-rocm = unstable.llama-cpp-rocm;
       llama-cpp = unstable.llama-cpp;
       mistralVibe = inputs.mistral-vibe.packages.${final.system}.default;
-      opencode = inputs.opencode.packages.${final.system}.opencode;
+      opencode = unstable.opencode;
       plex = unstable.plex;
       tuios = inputs.tuios.packages.${final.system}.default;
       vscode-fhs = unstable.vscode-fhs;
@@ -26,4 +26,3 @@
   modifications = final: prev: {};
 }
 // {homelab-nix-overlay = inputs.homelab-nix.overlays.default;}
-// {harness-jail-overlay = inputs.harness-jail.overlays.default;}
