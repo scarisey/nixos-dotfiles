@@ -38,7 +38,9 @@
   services.journald.settings = {
     Journal = {
       SystemMaxUse = "512MB";
+      SystemKeepFree = "2G";
       RuntimeMaxUse = "512MB";
+      RuntimeKeepFree = "2G";
     };
   };
   # handle virtual devices
