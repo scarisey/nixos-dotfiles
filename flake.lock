@@ -576,11 +576,11 @@
         "nixpkgs": "nixpkgs_6"
       },
       "locked": {
-        "lastModified": 1797478776,
-        "narHash": "sha256-0Z0zpplJWy4B840qFCXItyRf03d/Eru4dj5Tg+3kKjg=",
+        "lastModified": 1797932854,
+        "narHash": "sha256-tQA0gF/t3TF4uK2Pcy3LQAJksq7v3hN2AdXvZjb8KDU=",
         "owner": "scarisey",
         "repo": "homelab-nix",
-        "rev": "bddf76092c1461de3cb07ef3bfb38962d43dd030",
+        "rev": "d7ea3ba4060e3163e6fb00d70908fe022e5ea913",
         "type": "github"
       },
       "original": {
