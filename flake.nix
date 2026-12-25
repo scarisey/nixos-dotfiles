@@ -20,7 +20,7 @@
     ghostty.url = "github:ghostty-org/ghostty";
 
     #tuios multiplexer
-    tuios.url = "github:Gaurav-Gosain/tuios";
+    tuios.url = "github:Gaurav-Gosain/tuios/e96edef6ea8b5ccdb71f5113f83ec1c6c5c30a45";
 
     # Mistral Vibe
     mistral-vibe.url = "github:mistralai/mistral-vibe";

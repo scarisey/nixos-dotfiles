@@ -1262,16 +1262,17 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1798149706,
-        "narHash": "sha256-uiNRr4YO6CboLrtlCUr3/7Ex4TV8x+/I1OVlDsqeQqM=",
+        "lastModified": 1796990047,
+        "narHash": "sha256-4CE+dM88aZ3a7gTbfsoT8PRJA0Q7V8gbA2z/3A2W9S0=",
         "owner": "Gaurav-Gosain",
         "repo": "tuios",
-        "rev": "5cb685c9cb65924829f6393c8abd5ee363aab8ae",
+        "rev": "e96edef6ea8b5ccdb71f5113f83ec1c6c5c30a45",
         "type": "github"
       },
       "original": {
         "owner": "Gaurav-Gosain",
         "repo": "tuios",
+        "rev": "e96edef6ea8b5ccdb71f5113f83ec1c6c5c30a45",
         "type": "github"
       }
     },
