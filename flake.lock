@@ -1008,11 +1008,11 @@
     },
     "private-vault": {
       "locked": {
-        "lastModified": 1794678780,
-        "narHash": "sha256-WDSLR/fUqHAPSZnpOgC7WDsMf08TN0jbQAP1kWxxeZg=",
+        "lastModified": 1798275629,
+        "narHash": "sha256-lpxvxztMUSF4hyar03zqD+NY39SpM92R5gqc8nMAfuM=",
         "owner": "scarisey",
         "repo": "vault",
-        "rev": "63b2fde18119d07c5fc876cf770713a91e649b8b",
+        "rev": "52c9a06cf21eb812f2edafe687fa081ef5b3dfe1",
         "type": "github"
       },
       "original": {
