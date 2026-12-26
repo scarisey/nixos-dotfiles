@@ -14,6 +14,7 @@
   home.packages = with pkgs; [
     filter-nef-by-rating
     tuios
+    herdr-core
   ];
 
   services.pullix = {

@@ -11,7 +11,7 @@
   scarisey.devtools.opencode = true;
   scarisey.restic = {
     enable = true;
-    all = true;
+    cronos = true;
   };
   scarisey.kde.enable = true;
 
