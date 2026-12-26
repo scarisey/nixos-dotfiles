@@ -16,6 +16,7 @@
   scarisey.kde.enable = true;
 
   home.packages = with pkgs; [
+    herdr-desktop
     tuios
     darktable
     filter-nef-by-rating
