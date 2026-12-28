@@ -19,7 +19,7 @@ in {
       lanPort = 443;
       wanPort = 8443;
       ipv4 = "192.168.1.79";
-      ipv6 = "fe80::291b:a25b:4e6d:5a84";
+      ipv6 = "fe80::12ff:e0ff:fea9:b2fe";
       domains = let
         rootDomain = "carisey.dev";
         internalDomain = "internal.${rootDomain}";
@@ -32,10 +32,6 @@ in {
           jellyfin = {
             domain = "jellyfin.${rootDomain}";
             proxyPass = "http://localhost:8096";
-          };
-          microbin = {
-            domain = "microbin.${rootDomain}";
-            proxyPass = "http://127.0.0.1:8050$request_uri";
           };
           immich = {
             domain = "immich.${rootDomain}";
@@ -56,6 +52,10 @@ in {
             domain = "frigate.${internalDomain}";
             proxyPass = "https://localhost:8971";
             proxyWebsockets = true;
+          };
+          microbin = {
+            domain = "microbin.${internalDomain}";
+            proxyPass = "http://127.0.0.1:8050$request_uri";
           };
         };
       };

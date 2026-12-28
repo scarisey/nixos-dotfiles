@@ -1,5 +1,5 @@
 {config, ...}: let
-  domain = config.scarisey.homelab.settings.domains.public.microbin.domain;
+  domain = config.scarisey.homelab.settings.domains.lan.microbin.domain;
 in {
   services.microbin = {
     enable = true;
