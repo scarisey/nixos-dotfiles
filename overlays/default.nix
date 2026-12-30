@@ -14,7 +14,6 @@
       immich-unstable = unstable.immich;
       llama-cpp-rocm = unstable.llama-cpp-rocm;
       llama-cpp = unstable.llama-cpp;
-      mistralVibe = inputs.mistral-vibe.packages.${final.system}.default;
       opencode = unstable.opencode;
       plex = unstable.plex;
       tuios = inputs.tuios.packages.${final.system}.default;

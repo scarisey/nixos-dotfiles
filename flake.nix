@@ -13,26 +13,14 @@
     #For secrets encryption
     sops-nix.url = "github:Mic92/sops-nix";
 
-    #Android SDK
-    android-nixpkgs.url = "github:tadfisher/android-nixpkgs";
-
     #ghostty terminal
     ghostty.url = "github:ghostty-org/ghostty";
 
     #tuios multiplexer
     tuios.url = "github:Gaurav-Gosain/tuios/e96edef6ea8b5ccdb71f5113f83ec1c6c5c30a45";
 
-    # Mistral Vibe
-    mistral-vibe.url = "github:mistralai/mistral-vibe";
-
     #Homelabe separate module
     homelab-nix.url = "github:scarisey/homelab-nix";
-
-    #MicroVMs
-    microvm = {
-      url = "github:microvm-nix/microvm.nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
 
     nixvim = {
       url = "github:nix-community/nixvim";
@@ -55,7 +43,6 @@
     self,
     nixpkgs,
     home-manager,
-    android-nixpkgs,
     ...
   } @ inputs: let
     inherit (self) outputs;
@@ -114,7 +101,7 @@
         home-manager.lib.homeManagerConfiguration {
           pkgs = import nixpkgs {
             inherit system;
-            overlays = overlays ++ [android-nixpkgs.overlays.default];
+            overlays = overlays;
           };
           extraSpecialArgs = {inherit inputs outputs;};
           modules = [path];
