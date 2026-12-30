@@ -335,7 +335,6 @@ Current configurations:
 
 === Home Manager Modules (modules/home-manager/)
 
-* `android.nix` - Android development tools
 * `autoUpdate.nix` - Auto-update configuration
 * `devtools.nix` - Development tools and IDEs
 * `ghostty/` - Ghostty terminal configuration

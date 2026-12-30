@@ -28,9 +28,7 @@ in {
     go = mkEnableOption "Go dev tools";
     protobuf = mkEnableOption "Protobuf tools";
     antora = mkEnableOption "Antora";
-    android = mkEnableOption "Android";
     duckdb = mkEnableOption "DuckDB";
-    mistralVibe = mkEnableOption "Mistral Vibe CLI";
     opencode = mkEnableOption "Opencode CLI";
     nixgl = {
       enable = mkEnableOption "Enable NixGL wrappers";
@@ -45,7 +43,6 @@ in {
   in
     mkIf cfg.enable (mkMerge [
       {
-        scarisey.android.enable = cfg.android;
         home.packages = with pkgs;
           [
             #c
@@ -102,9 +99,6 @@ in {
           ]
           ++ optionals (cfg.duckdb || cfg.all) [
             duckdb
-          ]
-          ++ optionals cfg.mistralVibe [
-            mistralVibe
           ];
         programs.zsh.initContent = lib.mkOrder 1500 ''
           eval "$(devenv hook zsh)"

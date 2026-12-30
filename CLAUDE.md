@@ -81,7 +81,6 @@ Each includes `../common.nix` which imports all home-manager modules and sets up
 | `nixpkgs-master` | Bleeding edge packages | master |
 | `home-manager` | User environment | release-25.05 |
 | `sops-nix` | Secrets management | Latest |
-| `android-nixpkgs` | Android SDK | Latest |
 | `ghostty` | Terminal emulator | Latest |
 | `nixgl` | OpenGL for non-NixOS | Latest |
 | `homelab-nix` | Homelab modules | scarisey's repo |
@@ -116,7 +115,6 @@ Each includes `../common.nix` which imports all home-manager modules and sets up
 - `nvim/` - Neovim configuration
 - `ssh/` - SSH config with private hosts via SOPS
 - `tmux/` - Tmux configuration
-- `android.nix` - Android Studio and SDK
 - `gui.nix` - GUI applications (browsers, media players)
 - `autoUpdate.nix` - Auto-update services
 
