@@ -880,11 +880,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1798090984,
-        "narHash": "sha256-vbP1pfjrsskkEGMHJzXsrGjmb9oCjZP87rot+Fayi9o=",
+        "lastModified": 1798626932,
+        "narHash": "sha256-Xt2whRkYiMybYtH3KXembKqW1S6GIro1UDaEpEtoZ8M=",
         "owner": "scarisey",
         "repo": "pullix",
-        "rev": "eb468ff47d48054a3e0bf99e649fc82f8f5fd1a1",
+        "rev": "09652d55ccaf6d18c4dc86eeec67f24b6d19f080",
         "type": "github"
       },
       "original": {
